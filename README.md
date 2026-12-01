@@ -55,19 +55,20 @@ shown below:
 `_connector.yml:`
 
 ``` yaml
+---
 metadata:
   path: !expr withr::local_tempdir()
 
 datasources:
   - name: "folder"
     backend:
-        type: "connector::connector_fs"
-        path: "{metadata.path}"
+      type: "connector::connector_fs"
+      path: "{metadata.path}"
   - name: "database"
     backend:
-        type: "connector::connector_dbi"
-        drv: "RSQLite::SQLite()"
-        dbname: ":memory:"
+      type: "connector::connector_dbi"
+      drv: "RSQLite::SQLite()"
+      dbname: ":memory:"
 ```
 
 It is easy to initialize this file with:
@@ -93,22 +94,25 @@ configuration file as input:
 library(connector)
 
 db <- connect("_connector.yml")
-#> ───────────────────────────────────────────────────
+#> ────────────────────────────────────────────────────────────────────────────────
 #> Connection to:
 #> → folder
 #> • connector::connector_fs
-#> • /var/folders/kv/q2rqqp3s0s5f9rxn_854l2lm0000gp/T//RtmpMlcjzV/file151272fbf7ccb
-#> [1] "ConnectorFS" "Connector"   "R6"
-#> ───────────────────────────────────────────────────
+#> • /var/folders/fx/71by3f551qzb5wkxt82cv15m0000gp/T//RtmpEG5YG8/file51fe59cafd76
+#> ────────────────────────────────────────────────────────────────────────────────
 #> Connection to:
 #> → database
 #> • connector::connector_dbi
 #> • RSQLite::SQLite() and :memory:
 
 print(db)
-#> <connectors>
+#> <connector::connectors/list/S7_object>
 #>   $folder <ConnectorFS>
 #>   $database <ConnectorDBI>
+#> 
+#>   Metadata:
+#>   → path:
+#>   "/var/folders/fx/71by3f551qzb5wkxt82cv15m0000gp/T//RtmpEG5YG8/file51fe59cafd76"
 ```
 
 This creates a `connectors` objects that contains each `connector`. When
@@ -129,6 +133,7 @@ print(db$database)
 #> • `remove_cnt.ConnectorDBI()`
 #> • `tbl_cnt.ConnectorDBI()`
 #> • `write_cnt.ConnectorDBI()`
+#> • `check_resource.Connector()`
 #> Specifications:
 #> • conn: <SQLiteConnection>
 ```
