@@ -198,10 +198,10 @@ extract_base_info <- function(full_func_name, is_r6) {
   if (is.null(package_name)) {
     package_name <- if (is_r6) {
       # For R6, get the package from the class's parent environment
-      getNamespaceName(get(func_name)$parent_env)
+      unname(getNamespaceName(get(func_name)$parent_env))
     } else {
       # For standard functions, get the package from the function's environment
-      getNamespaceName(environment(get(func_name)))
+      unname(getNamespaceName(environment(get(func_name))))
     }
   }
 
