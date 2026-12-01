@@ -141,7 +141,7 @@ print_cnt <- function(connector_object) {
       rlang::set_names() |>
       lapply(\(x) {
         y <- connector_object[[x]]
-        if (!is.character(y) & !is.numeric(y)) {
+        if (!is.character(y) && !is.numeric(y)) {
           y <- paste0("{.cls ", class(y), "}")
         }
         y
