@@ -8,6 +8,7 @@
 
 ## Bug fixes
 * Compatible with S7 1.0.0, which renamed the first argument of `new_object()` (#168).
+* Fix test failure on R-devel, where `getNamespaceName()` returns unnamed strings (#169).
 
 # connector 1.0.0
 
