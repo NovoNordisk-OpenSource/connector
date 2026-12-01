@@ -42,7 +42,7 @@ construct_connectors <- function(
   }
 
   S7::new_object(
-    .parent = list(...),
+    list(...),
     metadata = .metadata,
     datasources = datasources(.datasources)
   )
