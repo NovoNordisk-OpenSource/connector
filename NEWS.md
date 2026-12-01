@@ -1,4 +1,4 @@
-# connector dev
+# connector (development version)
 
 ## Breaking Changes
 * Previously deprecated `datasources()` function removed.
