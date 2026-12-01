@@ -7,7 +7,7 @@
 * Changed `connectors()` and `nested_connectors()` to be S7 classes for more robust creation and use.
 
 ## Bug fixes
-* Compatible with S7 1.0.0, which renamed the first argument of `new_object()`.
+* Compatible with S7 1.0.0, which renamed the first argument of `new_object()` (#168).
 
 # connector 1.0.0
 
