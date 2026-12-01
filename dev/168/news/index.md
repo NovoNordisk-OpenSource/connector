@@ -17,7 +17,8 @@
 ### Bug fixes
 
 - Compatible with S7 1.0.0, which renamed the first argument of
-  `new_object()`.
+  `new_object()`
+  ([\#168](https://github.com/NovoNordisk-OpenSource/connector/issues/168)).
 
 ## connector 1.0.0
 

@@ -331,7 +331,7 @@ cnt
 #> • `upload_directory_cnt.ConnectorFS()`
 #> • `write_cnt.ConnectorFS()`
 #> Specifications:
-#> • path: /tmp/Rtmp8PTAqn/test1d81520c4627
+#> • path: /tmp/RtmpE06Azs/test1d521458860d
 
 # You can do the same thing using wrapper function connector_fs()
 cnt <- connector_fs(folder)
@@ -355,7 +355,7 @@ cnt
 #> • `upload_directory_cnt.ConnectorFS()`
 #> • `write_cnt.ConnectorFS()`
 #> Specifications:
-#> • path: /tmp/Rtmp8PTAqn/test1d81520c4627
+#> • path: /tmp/RtmpE06Azs/test1d521458860d
 
 # List content
 cnt$list_content_cnt()
