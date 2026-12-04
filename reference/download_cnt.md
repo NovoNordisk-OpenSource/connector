@@ -82,9 +82,9 @@ cnt <- connectors(data = connector_fs(folder)) |> add_logs()
 
 cnt$data |>
   write_cnt(iris, "iris.csv")
-#> {"time":"2026-10-19 15:02:55","type":"write","file":"iris.csv @ /tmp/RtmpO2P6wJ/test1cf376cf7ed1"}
+#> {"time":"2026-12-04 06:48:13","type":"write","file":"iris.csv @ /tmp/RtmpfXskKU/test1f09619ce596"}
 
 cnt$data |>
   download_cnt("iris.csv", tempfile(fileext = ".csv"))
-#> {"time":"2026-10-19 15:02:55","type":"read","file":"iris.csv @ /tmp/RtmpO2P6wJ/test1cf376cf7ed1"}
+#> {"time":"2026-12-04 06:48:13","type":"read","file":"iris.csv @ /tmp/RtmpfXskKU/test1f09619ce596"}
 ```

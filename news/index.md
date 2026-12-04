@@ -1,5 +1,25 @@
 # Changelog
 
+## connector (development version)
+
+### Breaking Changes
+
+- Previously deprecated `datasources()` function removed.
+
+### Enhancements
+
+- Changed
+  [`connectors()`](https://novonordisk-opensource.github.io/connector/reference/connectors.md)
+  and
+  [`nested_connectors()`](https://novonordisk-opensource.github.io/connector/reference/nested_connectors.md)
+  to be S7 classes for more robust creation and use.
+
+### Bug fixes
+
+- Compatible with S7 1.0.0, which renamed the first argument of
+  `new_object()`
+  ([\#168](https://github.com/NovoNordisk-OpenSource/connector/issues/168)).
+
 ## connector 1.0.0
 
 CRAN release: 2025-08-19

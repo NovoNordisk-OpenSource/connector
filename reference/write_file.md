@@ -39,12 +39,12 @@ file is chosen depending on the file extension.
 &nbsp;
 
 - `json`:
-  [`jsonlite::write_json()`](https://jeroen.r-universe.dev/jsonlite/reference/read_json.html)
+  [`jsonlite::write_json()`](https://rdrr.io/pkg/jsonlite/man/read_json.html)
 
 &nbsp;
 
 - `excel`:
-  [`writexl::write_xlsx()`](https://docs.ropensci.org/writexl//reference/write_xlsx.html)
+  [`writexl::write_xlsx()`](https://docs.ropensci.org/writexl/reference/write_xlsx.html)
 
 ## Usage
 

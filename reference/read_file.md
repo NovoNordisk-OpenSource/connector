@@ -53,7 +53,7 @@ methods:
 &nbsp;
 
 - `json`:
-  [`jsonlite::read_json()`](https://jeroen.r-universe.dev/jsonlite/reference/read_json.html)
+  [`jsonlite::read_json()`](https://rdrr.io/pkg/jsonlite/man/read_json.html)
 
 &nbsp;
 

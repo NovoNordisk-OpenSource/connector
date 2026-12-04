@@ -67,7 +67,7 @@ cnts$sdtm
 #> • `upload_directory_cnt.ConnectorFS()`
 #> • `write_cnt.ConnectorFS()`
 #> Specifications:
-#> • path: /tmp/RtmpO2P6wJ
+#> • path: /tmp/RtmpfXskKU
 
 cnts$adam
 #> <ConnectorDBI>

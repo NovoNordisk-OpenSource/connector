@@ -116,6 +116,7 @@ config <- system.file("config", "_connector.yml", package = "connector")
 # Show the raw configuration file
 readLines(config) |>
   cat(sep = "\n")
+#> ---
 #> # A example of the configuration file for FS and Database
 #> metadata:
 #>   trial: "demo_trial"
@@ -125,14 +126,14 @@ readLines(config) |>
 #> datasources:
 #>   - name: "adam"
 #>     backend:
-#>         type: "connector_fs"
-#>         path: "{metadata.root_path}/{metadata.trial}/adam"
-#>         extra_class: "{metadata.extra_class}"
+#>       type: "connector_fs"
+#>       path: "{metadata.root_path}/{metadata.trial}/adam"
+#>       extra_class: "{metadata.extra_class}"
 #>   - name: "sdtm"
 #>     backend:
-#>         type: "connector_dbi"
-#>         drv: "RSQLite::SQLite()"
-#>         dbname: ":memory:"
+#>       type: "connector_dbi"
+#>       drv: "RSQLite::SQLite()"
+#>       dbname: ":memory:"
 
 # Connect to the datasources specified in it
 cnts <- connect(config)
@@ -241,6 +242,7 @@ config_nested <- system.file("config", "_nested_connector.yml", package = "conne
 
 readLines(config_nested) |>
   cat(sep = "\n")
+#> ---
 #> # A example of the configuration file nested connectors
 #> - name: "study1"
 #>   metadata:
@@ -249,8 +251,8 @@ readLines(config_nested) |>
 #>   datasources:
 #>     - name: "adam_fs"
 #>       backend:
-#>           type: "connector_fs"
-#>           path: "{metadata.root_path}/{metadata.trial}/adam"
+#>         type: "connector_fs"
+#>         path: "{metadata.root_path}/{metadata.trial}/adam"
 #> 
 #> - name: "study2"
 #>   metadata:
@@ -259,8 +261,8 @@ readLines(config_nested) |>
 #>   datasources:
 #>     - name: "adam_fs"
 #>       backend:
-#>           type: "connector_fs"
-#>           path: "{metadata.root_path}/{metadata.trial}/adam"
+#>         type: "connector_fs"
+#>         path: "{metadata.root_path}/{metadata.trial}/adam"
 
 cnts_nested <- connect(config_nested)
 #> ────────────────────────────────────────────────────────────────────────────────
