@@ -27,7 +27,7 @@ test_that("extract_base_info correctly extracts package and function names", {
   result2 <- extract_base_info("Connector$new", TRUE)
   expect_equal(
     result2,
-    list(package_name = c(name = "connector"), func_name = "Connector")
+    list(package_name = "connector", func_name = "Connector")
   )
 })
 
