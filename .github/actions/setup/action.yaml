@@ -1,3 +1,4 @@
+---
 name: Specific setup for connector
 description: Starts a postgres database for unit tests
 runs:

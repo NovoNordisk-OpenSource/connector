@@ -1,3 +1,4 @@
+---
 # A example of the configuration file nested connectors
 - name: "study1"
   metadata:
@@ -6,8 +7,8 @@
   datasources:
     - name: "adam_fs"
       backend:
-          type: "connector_fs"
-          path: "{metadata.root_path}/{metadata.trial}/adam"
+        type: "connector_fs"
+        path: "{metadata.root_path}/{metadata.trial}/adam"
 
 - name: "study2"
   metadata:
@@ -16,5 +17,5 @@
   datasources:
     - name: "adam_fs"
       backend:
-          type: "connector_fs"
-          path: "{metadata.root_path}/{metadata.trial}/adam"
+        type: "connector_fs"
+        path: "{metadata.root_path}/{metadata.trial}/adam"

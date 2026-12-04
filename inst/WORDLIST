@@ -6,6 +6,7 @@ ACTARM
 ACTARMCD
 adam
 ADaM
+adlb
 ADT
 ADY
 AE
@@ -269,10 +270,14 @@ paRC
 PARCAT
 Pbo
 PCHG
+pharmaverse
+pharmaverseadam
+pharmaversesdtm
 phosphatase
 Phosphatase
 pI
 pkgdown
+pkgload
 plood
 Plood
 png
@@ -337,6 +342,7 @@ stdm
 STDM
 stopifnot
 str
+stringr
 strsplit
 STUDYID
 SUBJID

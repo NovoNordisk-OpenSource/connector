@@ -20,7 +20,7 @@ NULL
 #' @noRd
 construct_nested_connectors <- function(...) {
   S7::new_object(
-    .parent = list(...)
+    list(...)
   )
 }
 

@@ -1,3 +1,4 @@
+---
 # A example of the configuration file for FS and Database
 metadata:
   trial: "demo_trial"
@@ -6,5 +7,5 @@ metadata:
 datasources:
   - name: "adam"
     backend:
-        type: "connector_fs"
-        path: "{metadata.root_path}/{metadata.trial}/adam"
+      type: "connector_fs"
+      path: "{metadata.root_path}/{metadata.trial}/adam"

@@ -1,13 +1,14 @@
+---
 metadata:
   path: !expr withr::local_tempdir()
 
 datasources:
   - name: "folder"
     backend:
-        type: "connector::connector_fs"
-        path: "{metadata.path}"
+      type: "connector::connector_fs"
+      path: "{metadata.path}"
   - name: "database"
     backend:
-        type: "connector::connector_dbi"
-        drv: "RSQLite::SQLite()"
-        dbname: ":memory:"
+      type: "connector::connector_dbi"
+      drv: "RSQLite::SQLite()"
+      dbname: ":memory:"
