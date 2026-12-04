@@ -114,5 +114,5 @@ write.csv(iris, temp_file, row.names = FALSE)
 
 cnt$data |>
   upload_cnt(temp_file, "uploaded_iris.csv")
-#> {"time":"2026-12-01 15:24:58","type":"write","file":"uploaded_iris.csv @ /tmp/RtmpaSkyuc/test1d425735ea75"}
+#> {"time":"2026-12-04 06:48:02","type":"write","file":"uploaded_iris.csv @ /tmp/RtmpgBDLuA/test1e2455f86c98"}
 ```

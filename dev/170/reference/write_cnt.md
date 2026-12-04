@@ -134,5 +134,5 @@ cnt <- connectors(data = connector_dbi(RSQLite::SQLite())) |> add_logs()
 
 cnt$data |>
   write_cnt(mtcars, "cars")
-#> {"time":"2026-12-01 15:24:58","type":"write","file":"cars @ driver: SQLiteConnection, dbname: "}
+#> {"time":"2026-12-04 06:48:02","type":"write","file":"cars @ driver: SQLiteConnection, dbname: "}
 ```

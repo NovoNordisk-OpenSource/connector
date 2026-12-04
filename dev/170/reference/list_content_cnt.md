@@ -87,10 +87,10 @@ cnt <- connectors(data = connector_fs(folder)) |> add_logs()
 
 cnt$data |>
   write_cnt(iris, "iris.csv")
-#> {"time":"2026-12-01 15:24:53","type":"write","file":"iris.csv @ /tmp/RtmpaSkyuc/test1d421b554587"}
+#> {"time":"2026-12-04 06:47:57","type":"write","file":"iris.csv @ /tmp/RtmpgBDLuA/test1e24c697471"}
 
 cnt$data |>
   list_content_cnt()
-#> {"time":"2026-12-01 15:24:53","type":"read","file":". @ /tmp/RtmpaSkyuc/test1d421b554587"}
+#> {"time":"2026-12-04 06:47:57","type":"read","file":". @ /tmp/RtmpgBDLuA/test1e24c697471"}
 #> [1] "iris.csv"
 ```
