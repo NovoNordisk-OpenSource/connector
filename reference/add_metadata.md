@@ -44,5 +44,5 @@ config <- config |>
     value = "new_value"
   )
 config
-#> [1] "/tmp/RtmpfXskKU/file1f0933c5bfc0.yml"
+#> [1] "/tmp/RtmptFOJ30/file1e2426093c57.yml"
 ```

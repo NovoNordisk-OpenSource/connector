@@ -19,6 +19,10 @@
 - Compatible with S7 1.0.0, which renamed the first argument of
   `new_object()`
   ([\#168](https://github.com/NovoNordisk-OpenSource/connector/issues/168)).
+- Fix test failure on R-devel, where
+  [`getNamespaceName()`](https://rdrr.io/r/base/ns-reflect.html) returns
+  unnamed strings
+  ([\#169](https://github.com/NovoNordisk-OpenSource/connector/issues/169)).
 
 ## connector 1.0.0
 

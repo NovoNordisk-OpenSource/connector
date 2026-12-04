@@ -41,10 +41,10 @@ config <- config |>
     backend = list(type = "connector_fs", path = "new_path")
   )
 config
-#> [1] "/tmp/RtmpfXskKU/file1f09113fff0f.yml"
+#> [1] "/tmp/RtmptFOJ30/file1e2433374d67.yml"
 # Now remove it
 config <- config |>
   remove_datasource("new_datasource")
 config
-#> [1] "/tmp/RtmpfXskKU/file1f09113fff0f.yml"
+#> [1] "/tmp/RtmptFOJ30/file1e2433374d67.yml"
 ```
