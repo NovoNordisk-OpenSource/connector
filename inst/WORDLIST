@@ -60,6 +60,7 @@ CHOL
 chr
 classname
 cli
+clin
 cloneable
 cls
 CMD
@@ -109,6 +110,7 @@ dev
 Dilirubin
 dir
 dL
+dm
 DM
 DMDTC
 DMDY
@@ -189,6 +191,7 @@ inv
 io
 IssueNumber
 isTRUE
+Jakub
 ji
 json
 jsonlite
@@ -336,6 +339,7 @@ sep
 setenv
 setosa
 SITEID
+Sobolewski
 spartateB
 src
 stdm
