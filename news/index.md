@@ -13,6 +13,10 @@
   and
   [`nested_connectors()`](https://novonordisk-opensource.github.io/connector/reference/nested_connectors.md)
   to be S7 classes for more robust creation and use.
+- [`connect()`](https://novonordisk-opensource.github.io/connector/reference/connect.md)
+  now names the datasource that failed to connect and keeps the original
+  error as its cause
+  ([\#91](https://github.com/NovoNordisk-OpenSource/connector/issues/91)).
 
 ### Bug fixes
 

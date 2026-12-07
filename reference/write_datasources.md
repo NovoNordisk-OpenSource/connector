@@ -49,11 +49,11 @@ re_connect <- connect(yml_file)
 #> → fs
 #> • connector::connector_fs
 #> • Error in eval(.x) : object 'folder' not found
-#> Error in purrr::map(config$datasources, create_connection): ℹ In index: 1.
-#> Caused by error in `try_connect()`:
-#> ! Problem in connection to the backend:
-#> Error in validate_resource(self) : Invalid file system connector: Error in
-#> eval(.x) : object 'folder' not found does not exist.
+#> Error in connect(yml_file): Failed to create connection to datasource "fs".
+#> ℹ Check the backend configuration of "fs".
+#> Caused by error in `validate_resource()`:
+#> ! Invalid file system connector: Error in eval(.x) : object 'folder' not
+#>   found does not exist.
 re_connect
 #> Error: object 're_connect' not found
 ```
