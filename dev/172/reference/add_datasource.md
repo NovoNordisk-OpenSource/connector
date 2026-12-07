@@ -46,5 +46,5 @@ config <- config |>
     backend = list(type = "connector_fs", path = "new_path")
   )
 config
-#> [1] "/tmp/RtmpoLksoD/file1eb33b1d3baf.yml"
+#> [1] "/tmp/Rtmpgl1a3D/file1e6d4753eb9.yml"
 ```

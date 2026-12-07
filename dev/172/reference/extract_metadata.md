@@ -48,7 +48,7 @@ cnts <- connect(config)
 #> Connection to:
 #> → adam
 #> • connector_fs
-#> • /tmp/RtmpoLksoD
+#> • /tmp/Rtmpgl1a3D
 
 # Extract all metadata
 result <- extract_metadata(cnts)
