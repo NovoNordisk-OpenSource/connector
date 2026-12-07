@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">connector</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.0.0.9007</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">1.1.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -39,21 +39,27 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="development version" id="connector-development-version">connector (development version)<a class="anchor" aria-label="anchor" href="#connector-development-version"></a></h2>
+<h2 class="pkg-version" data-toc-text="1.1.0" id="connector-110">connector 1.1.0<a class="anchor" aria-label="anchor" href="#connector-110"></a></h2>
 <div class="section level3">
-<h3 id="breaking-changes-development-version">Breaking Changes<a class="anchor" aria-label="anchor" href="#breaking-changes-development-version"></a></h3>
-<ul><li>Previously deprecated <code>datasources()</code> function removed.</li>
+<h3 id="breaking-changes-1-1-0">Breaking Changes<a class="anchor" aria-label="anchor" href="#breaking-changes-1-1-0"></a></h3>
+<ul><li>Previously deprecated <code>datasources()</code> function removed. Use <code><a href="../reference/list_datasources.html">list_datasources()</a></code> instead.</li>
 </ul></div>
 <div class="section level3">
-<h3 id="enhancements-development-version">Enhancements<a class="anchor" aria-label="anchor" href="#enhancements-development-version"></a></h3>
+<h3 id="enhancements-1-1-0">Enhancements<a class="anchor" aria-label="anchor" href="#enhancements-1-1-0"></a></h3>
 <ul><li>Changed <code><a href="../reference/connectors.html">connectors()</a></code> and <code><a href="../reference/nested_connectors.html">nested_connectors()</a></code> to be S7 classes for more robust creation and use.</li>
 <li>
 <code><a href="../reference/connect.html">connect()</a></code> now names the datasource that failed to connect and keeps the original error as its cause (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/91" class="external-link">#91</a>).</li>
+<li>Added <code>fs_ignore_case</code> option to match file names case-insensitively when reading from a <code>ConnectorFS</code> (e.g. <code>DM.csv</code> finds <code>dm.csv</code>). See <code><a href="../reference/connector-options.html">?"connector-options"</a></code>.</li>
+<li>
+<code><a href="../reference/read_cnt.html">read_cnt()</a></code> for <code>ConnectorFS</code> now looks for an exact file name first, and gives a clear message when it picks a file by name or by default extension (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/131" class="external-link">#131</a>).</li>
 </ul></div>
 <div class="section level3">
-<h3 id="bug-fixes-development-version">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-development-version"></a></h3>
+<h3 id="bug-fixes-1-1-0">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-1-0"></a></h3>
 <ul><li>Compatible with S7 1.0.0, which renamed the first argument of <code>new_object()</code> (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/168" class="external-link">#168</a>).</li>
 <li>Fix test failure on R-devel, where <code><a href="https://rdrr.io/r/base/ns-reflect.html" class="external-link">getNamespaceName()</a></code> returns unnamed strings (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/169" class="external-link">#169</a>).</li>
+<li>
+<code><a href="../reference/read_cnt.html">read_cnt()</a></code> for <code>ConnectorFS</code> now errors with <code>No file found with name</code> when no file matches, instead of a misleading “several files found” error (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/131" class="external-link">#131</a>).</li>
+<li>Documentation updated to match the implementation (<a href="https://github.com/NovoNordisk-OpenSource/connector/issues/151" class="external-link">#151</a>).</li>
 </ul></div>
 </div>
     <div class="section level2">

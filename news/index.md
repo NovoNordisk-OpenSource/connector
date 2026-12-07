@@ -1,10 +1,12 @@
 # Changelog
 
-## connector (development version)
+## connector 1.1.0
 
 ### Breaking Changes
 
-- Previously deprecated `datasources()` function removed.
+- Previously deprecated `datasources()` function removed. Use
+  [`list_datasources()`](https://novonordisk-opensource.github.io/connector/reference/list_datasources.md)
+  instead.
 
 ### Enhancements
 
@@ -17,6 +19,13 @@
   now names the datasource that failed to connect and keeps the original
   error as its cause
   ([\#91](https://github.com/NovoNordisk-OpenSource/connector/issues/91)).
+- Added `fs_ignore_case` option to match file names case-insensitively
+  when reading from a `ConnectorFS` (e.g. `DM.csv` finds `dm.csv`). See
+  [`?"connector-options"`](https://novonordisk-opensource.github.io/connector/reference/connector-options.md).
+- [`read_cnt()`](https://novonordisk-opensource.github.io/connector/reference/read_cnt.md)
+  for `ConnectorFS` now looks for an exact file name first, and gives a
+  clear message when it picks a file by name or by default extension
+  ([\#131](https://github.com/NovoNordisk-OpenSource/connector/issues/131)).
 
 ### Bug fixes
 
@@ -27,6 +36,12 @@
   [`getNamespaceName()`](https://rdrr.io/r/base/ns-reflect.html) returns
   unnamed strings
   ([\#169](https://github.com/NovoNordisk-OpenSource/connector/issues/169)).
+- [`read_cnt()`](https://novonordisk-opensource.github.io/connector/reference/read_cnt.md)
+  for `ConnectorFS` now errors with `No file found with name` when no
+  file matches, instead of a misleading “several files found” error
+  ([\#131](https://github.com/NovoNordisk-OpenSource/connector/issues/131)).
+- Documentation updated to match the implementation
+  ([\#151](https://github.com/NovoNordisk-OpenSource/connector/issues/151)).
 
 ## connector 1.0.0
 

@@ -78,12 +78,12 @@ db <- connect()
 #> Connection to:
 #> → adam
 #> • connector::connector_fs
-#> • /tmp/RtmpFhLcCr/file290c1842f714/adam
+#> • /tmp/RtmpvsA93f/file28283bdc0c45/adam
 #> ────────────────────────────────────────────────────────────────────────────────
 #> Connection to:
 #> → tfl
 #> • connector::connector_fs
-#> • /tmp/RtmpFhLcCr/file290c1842f714/tfl
+#> • /tmp/RtmpvsA93f/file28283bdc0c45/tfl
 ```
 
 Next, we manipulate the iris dataset and store it in the `adam`
@@ -129,7 +129,7 @@ function.
 setosa_filtered <- db$adam |>
   read_cnt("setosa") |>
   filter(Sepal.Length > 5)
-#> → Found one file: /tmp/RtmpFhLcCr/file290c1842f714/adam/setosa.rds
+#> → Found one file: /tmp/RtmpvsA93f/file28283bdc0c45/adam/setosa.rds
 ```
 
 Finally, we can create a plot with the `ggplot2` package and store it in

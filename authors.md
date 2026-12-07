@@ -8,6 +8,8 @@
 
 - **Vladimir Obucina**. Author.
 
+- **Jakub Sobolewski**. Contributor.
+
 - **Novo Nordisk A/S**. Copyright holder.
 
 ## Citation
@@ -16,13 +18,13 @@ Source:
 [`DESCRIPTION`](https://github.com/NovoNordisk-OpenSource/connector/blob/main/DESCRIPTION)
 
 Girard C, Thomsen A, Obucina V (2026). *connector: Streamlining Data
-Access in Clinical Research*. R package version 1.0.0.9007,
+Access in Clinical Research*. R package version 1.1.0,
 <https://novonordisk-opensource.github.io/connector/>.
 
     @Manual{,
       title = {connector: Streamlining Data Access in Clinical Research},
       author = {Cervan Girard and Aksel Thomsen and Vladimir Obucina},
       year = {2026},
-      note = {R package version 1.0.0.9007},
+      note = {R package version 1.1.0},
       url = {https://novonordisk-opensource.github.io/connector/},
     }
