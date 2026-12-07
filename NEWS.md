@@ -1,15 +1,19 @@
-# connector (development version)
+# connector 1.1.0
 
 ## Breaking Changes
-* Previously deprecated `datasources()` function removed.
+* Previously deprecated `datasources()` function removed. Use `list_datasources()` instead.
 
 ## Enhancements
 * Changed `connectors()` and `nested_connectors()` to be S7 classes for more robust creation and use.
 * `connect()` now names the datasource that failed to connect and keeps the original error as its cause (#91).
+* Added `fs_ignore_case` option to match file names case-insensitively when reading from a `ConnectorFS` (e.g. `DM.csv` finds `dm.csv`). See `?"connector-options"`.
+* `read_cnt()` for `ConnectorFS` now looks for an exact file name first, and gives a clear message when it picks a file by name or by default extension (#131).
 
 ## Bug fixes
 * Compatible with S7 1.0.0, which renamed the first argument of `new_object()` (#168).
 * Fix test failure on R-devel, where `getNamespaceName()` returns unnamed strings (#169).
+* `read_cnt()` for `ConnectorFS` now errors with `No file found with name` when no file matches, instead of a misleading "several files found" error (#131).
+* Documentation updated to match the implementation (#151).
 
 # connector 1.0.0
 
