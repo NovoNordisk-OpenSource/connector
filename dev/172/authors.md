@@ -8,6 +8,8 @@
 
 - **Vladimir Obucina**. Author.
 
+- **Jakub Sobolewski**. Contributor.
+
 - **Novo Nordisk A/S**. Copyright holder.
 
 ## Citation
