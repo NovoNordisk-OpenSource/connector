@@ -40,10 +40,10 @@ config <- config |>
     value = "new_value"
   )
 config
-#> [1] "/tmp/RtmpzMrU7d/file1e21685dd6ef.yml"
+#> [1] "/tmp/RtmpEIryD9/file1dff2cf14889.yml"
 #' # Now remove it
 config <- config |>
   remove_metadata("new_metadata")
 config
-#> [1] "/tmp/RtmpzMrU7d/file1e21685dd6ef.yml"
+#> [1] "/tmp/RtmpEIryD9/file1dff2cf14889.yml"
 ```

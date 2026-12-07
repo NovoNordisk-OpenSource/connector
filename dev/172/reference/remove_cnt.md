@@ -100,9 +100,9 @@ cnt <- connectors(data = connector_fs(folder)) |> add_logs()
 
 cnt$data |>
   write_cnt(iris, "iris.csv")
-#> {"time":"2026-12-07 08:25:27","type":"write","file":"iris.csv @ /tmp/RtmpzMrU7d/test1e214f345422"}
+#> {"time":"2026-12-07 08:33:13","type":"write","file":"iris.csv @ /tmp/RtmpEIryD9/test1dff3bfbcb45"}
 
 cnt$data |>
   remove_cnt("iris.csv")
-#> {"time":"2026-12-07 08:25:27","type":"delete","file":"iris.csv @ /tmp/RtmpzMrU7d/test1e214f345422"}
+#> {"time":"2026-12-07 08:33:13","type":"delete","file":"iris.csv @ /tmp/RtmpEIryD9/test1dff3bfbcb45"}
 ```
